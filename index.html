@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Golden Crust | Artisan Bakery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">The Golden Crust</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#cart-section">Cart (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Golden Hour Bakes</h1>
+        <p>Freshly baked sourdough, artisan pizzas, decadent cakes and coffee.</p>
+        <a href="#menu" class="btn">View Menu</a>
+    </section>
+
+    <section id="menu">
+        <h2 style="text-align:center; margin-top: 40px;">Our Menu</h2>
+        
+        <h3 class="category-title">Fresh Bakes</h3>
+        <div class="product-grid" id="fresh-bakes"></div>
+
+        <h3 class="category-title">Cakes</h3>
+        <div class="product-grid" id="cakes"></div>
+
+        <h3 class="category-title">Cafe Style Pizza</h3>
+        <div class="product-grid" id="pizza"></div>
+
+        <h3 class="category-title">Cookies</h3>
+        <div class="product-grid" id="cookies"></div>
+
+        <h3 class="category-title">Coffee & Drinks</h3>
+        <div class="product-grid" id="coffee"></div>
+    </section>
+
+    <section id="cart-section">
+        <h2>Your Shopping Bag</h2>
+        <div id="cart-items">
+            <p>Your bag is empty.</p>
+        </div>
+        <div class="cart-total">
+            <h3>Total: $<span id="total-price">0.00</span></h3>
+            <button class="btn" onclick="checkout()">Place Order</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
